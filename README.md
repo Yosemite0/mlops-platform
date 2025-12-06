@@ -244,7 +244,6 @@ This project is available for educational purposes.
 ## 👥 Authors
 
 Developed as part of coursework on Internals of Application Servers at IIIT.
-## 👥 Contributors
 
 - Ayush Rawal (2024201036)
 - Priyanshu Sharma (2024201046)
@@ -255,7 +254,3 @@ Developed as part of coursework on Internals of Application Servers at IIIT.
 - Yash Chordia (2024201029)
 - Yash Bharatiya (2024201020)
 
-
----
-
-**Note**: This platform implements core MLOps concepts in a simplified manner. For production deployments, consider enterprise solutions like MLflow, Kubeflow, or SageMaker.
